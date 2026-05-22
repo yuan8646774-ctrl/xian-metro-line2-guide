@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>西安地铁二号线旅游站点指南</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="页面导航">
+      <a href="#stations">站点</a>
+      <a href="#route">路线</a>
+      <a href="#sources">来源</a>
+    </nav>
+    <div class="hero-copy">
+      <p class="eyebrow">2026 最新核对版 · Line 2</p>
+      <h1>西安地铁二号线旅游站点指南</h1>
+      <p>从草滩到常宁宫，按真实站序整理 25 个站点周边可游目的地。核心景点标明步行可达，非核心站点给出就近休闲或换乘建议。</p>
+      <div class="hero-actions">
+        <a class="primary" href="#stations">查看每站景点</a>
+        <a class="secondary" href="#sources">核对信息来源</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary" aria-label="线路摘要">
+      <div>
+        <span>25</span>
+        <p>运营站点</p>
+      </div>
+      <div>
+        <span>9</span>
+        <p>重要换乘站</p>
+      </div>
+      <div>
+        <span>南北</span>
+        <p>穿城中轴线</p>
+      </div>
+      <div>
+        <span>红色</span>
+        <p>线路识别色</p>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="筛选站点">
+      <label>
+        搜索站点或景点
+        <input id="searchInput" type="search" placeholder="例如：钟楼、城墙、小寨、大明宫">
+      </label>
+      <div class="filters" role="group" aria-label="景点类型筛选">
+        <button class="filter active" type="button" data-filter="all">全部</button>
+        <button class="filter" type="button" data-filter="walk">步行直达</button>
+        <button class="filter" type="button" data-filter="transfer">换乘推荐</button>
+        <button class="filter" type="button" data-filter="local">附近可游</button>
+      </div>
+    </section>
+
+    <section id="route" class="route-panel" aria-label="线路走向">
+      <div class="section-heading">
+        <p class="eyebrow">Route</p>
+        <h2>站点顺序</h2>
+      </div>
+      <ol id="routeList" class="route-list"></ol>
+    </section>
+
+    <section id="stations" class="stations" aria-label="站点景点列表">
+      <div class="section-heading">
+        <p class="eyebrow">Stations</p>
+        <h2>每站附近景点</h2>
+      </div>
+      <div id="stationGrid" class="station-grid"></div>
+    </section>
+
+    <section id="sources" class="sources" aria-label="信息来源">
+      <div class="section-heading">
+        <p class="eyebrow">Checked</p>
+        <h2>信息核对说明</h2>
+      </div>
+      <p>站点顺序依据 2026 年可查线路资料核对；页面采用最新站名，并在卡片中备注旧名。开放时间、门票和临时闭园会变化，出发前请以景区官方公告为准。</p>
+      <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Line_2_(Xi%27an_Metro)" target="_blank" rel="noreferrer">Line 2 (Xi'an Metro) 站点、换乘和更名脚注</a></li>
+        <li><a href="https://xa.bendibao.com/traffic/2024820/132107.shtm" target="_blank" rel="noreferrer">西安本地宝：西安地铁2号线站点线路图</a></li>
+        <li><a href="https://transit.navitime.com/zh-cn/cn/line/00000201" target="_blank" rel="noreferrer">NAVITIME Transit：西安地铁2号线车站一览</a></li>
+        <li><a href="https://sn.people.com.cn/n2/2025/1230/c186331-41458279.html" target="_blank" rel="noreferrer">人民网陕西：西安地铁15号线一期于2025年12月29日开通初期运营</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
